@@ -1,0 +1,15 @@
+# Core runtime / training
+torch>=2.0
+transformers>=4.40
+tokenizers>=0.15
+numpy>=1.24
+pillow>=10.0
+
+# Local agent server
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.0
+pyarrow>=14.0
+
+# Optional: demo recording (scripts/make_demo.py)
+playwright>=1.40
